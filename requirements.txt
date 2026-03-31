@@ -1,0 +1,15 @@
+fastapi==0.135.2
+uvicorn==0.42.0
+pydantic==2.12.5
+python-multipart==0.0.22
+pytest==9.0.2
+httpx==0.28.1
+streamlit==1.55.0
+requests==2.33.1
+pandas==2.3.3
+scikit-learn==1.8.0
+shap==0.51.0
+langchain==1.2.13
+langchain-community==0.4.1
+replicate==1.0.7
+redis==6.4.0
